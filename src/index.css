@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wdth,wght@0,75..100,300..800;1,75..100,300..800&family=Outfit:wght@100..900&family=Prata&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.active hr {
+  @apply block;
+}
+::-webkit-scrollbar {
+  @apply hidden;
+}
+* {
+  font-family: Outfit;
+  scrollbar-width: none; /* إخفاء الـ scrollbar */
+  -ms-overflow-style: none; /* لإخفاءه في Internet Explorer */
+}
+@media (max-width: 740px) {
+  .active p {
+    @apply text-white bg-primary;
+  }
+}
